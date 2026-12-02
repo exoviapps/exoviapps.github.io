@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Umut Polat Apps – Einfache Apps für den Alltag</title>
+<meta name="description" content="Einfache Android-Apps für den Alltag, entwickelt in Deutschland. Ohne Konto, ohne Datensammeln.">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.hub-hero{padding:72px 0 40px}
+.hub-hero .lead{font-size:19px;color:var(--ink2);margin-top:18px;max-width:36em}
+.apps{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.app{display:flex;flex-direction:column;gap:14px}
+.app .row{display:flex;gap:14px;align-items:center}
+.app img{width:60px;height:60px;border-radius:16px}
+.app h3{font-size:21px}
+.app .tag{font:600 13px/1 var(--body);color:var(--muted);margin-top:6px}
+.app p{margin:0}
+.app .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
+.app .btn{padding:12px 16px;font-size:15px;border-radius:12px}
+.soon{border-style:dashed;background:transparent;justify-content:center;align-items:flex-start;min-height:220px}
+.soon .ic{width:60px;height:60px;border-radius:16px;background:var(--surface2);display:flex;align-items:center;justify-content:center;color:var(--accent);font:600 30px/1 var(--display)}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:760px){.values{grid-template-columns:1fr}.hub-hero{padding-top:44px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M5 3.8v16.4c0 .8.9 1.3 1.6.9l14-8.2c.7-.4.7-1.4 0-1.8l-14-8.2C5.9 2.5 5 3 5 3.8z"/></symbol>
+</defs></svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" data-keep-lang><span>Umut Polat <i>Apps</i></span></a>
+    <div class="langs" role="group" aria-label="Sprache / Dil / Language">
+      <button data-lang="tr" aria-pressed="false">TR</button><button data-lang="de" aria-pressed="true">DE</button><button data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hub-hero">
+  <div class="wrap">
+    <span class="eyebrow" data-i18n="eyebrow">Android-Apps aus Deutschland</span>
+    <h1 data-i18n="h1">Einfache Apps für den Alltag.</h1>
+    <p class="lead" data-i18n="lead">Kleine, klare Android-Apps auf Deutsch, Türkisch und Englisch – gemacht, um ein Problem gut zu lösen.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="apps">
+      <!-- APP: MyFinance -->
+      <article class="card app">
+        <div class="row">
+          <img src="assets/img/icon.png" alt="" width="60" height="60">
+          <div><h3>MyFinance</h3><p class="tag" data-i18n="mf_tag">Finanzen · Android</p></div>
+        </div>
+        <p class="muted" data-i18n="mf_p">Privates Haushaltsbuch: Budget, Kredite und Raten im Blick. Ohne Konto, ohne Cloud.</p>
+        <div class="links">
+          <a class="btn primary" href="myfinance/" data-keep-lang data-i18n="more">Mehr erfahren</a>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=de.myfinance.app" rel="noopener"><svg><use href="#i-play"/></svg>Google Play</a>
+        </div>
+      </article>
+      <!-- Neue App: diesen Block kopieren -->
+      <article class="card app soon">
+        <div class="ic" aria-hidden="true">+</div>
+        <h3 data-i18n="soon_h">Weitere Apps folgen</h3>
+        <p class="muted" data-i18n="soon_p">Neue Apps sind in Arbeit. Schau bald wieder vorbei.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="values">
+      <div class="card"><h3 data-i18n="v1h">Deine Daten bleiben bei dir</h3><p data-i18n="v1p">Wo es geht, arbeiten die Apps ohne Konto und speichern nur auf deinem Gerät.</p></div>
+      <div class="card"><h3 data-i18n="v2h">Drei Sprachen</h3><p data-i18n="v2p">Jede App gibt es auf Deutsch, Türkisch und Englisch.</p></div>
+      <div class="card"><h3 data-i18n="v3h">Eine App, eine Aufgabe</h3><p data-i18n="v3p">Klar aufgebaut und schnell verstanden – ohne unnötige Extras.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Umut Polat</span>
+    <nav>
+      <a href="datenschutz.html" data-i18n="nav_privacy">Datenschutz</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="mailto:umutpolat79@gmail.com" data-i18n="nav_contact">Kontakt</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+window.I18N = {
+de:{_title:"Umut Polat Apps – Einfache Apps für den Alltag",_desc:"Einfache Android-Apps für den Alltag, entwickelt in Deutschland. Ohne Konto, ohne Datensammeln.",
+eyebrow:"Android-Apps aus Deutschland",h1:"Einfache Apps für den Alltag.",lead:"Kleine, klare Android-Apps auf Deutsch, Türkisch und Englisch – gemacht, um ein Problem gut zu lösen.",
+mf_tag:"Finanzen · Android",mf_p:"Privates Haushaltsbuch: Budget, Kredite und Raten im Blick. Ohne Konto, ohne Cloud.",more:"Mehr erfahren",
+soon_h:"Weitere Apps folgen",soon_p:"Neue Apps sind in Arbeit. Schau bald wieder vorbei.",
+v1h:"Deine Daten bleiben bei dir",v1p:"Wo es geht, arbeiten die Apps ohne Konto und speichern nur auf deinem Gerät.",
+v2h:"Drei Sprachen",v2p:"Jede App gibt es auf Deutsch, Türkisch und Englisch.",v3h:"Eine App, eine Aufgabe",v3p:"Klar aufgebaut und schnell verstanden – ohne unnötige Extras.",
+nav_privacy:"Datenschutz",nav_contact:"Kontakt"},
+tr:{_title:"Umut Polat Apps – Günlük hayat için sade uygulamalar",_desc:"Almanya'da geliştirilen, günlük hayat için sade Android uygulamaları. Hesap yok, veri toplama yok.",
+eyebrow:"Almanya'dan Android uygulamaları",h1:"Günlük hayat için sade uygulamalar.",lead:"Türkçe, Almanca ve İngilizce, küçük ve anlaşılır Android uygulamaları – her biri bir sorunu iyi çözmek için.",
+mf_tag:"Finans · Android",mf_p:"Kişisel bütçe defteri: bütçe, kredi ve taksitler tek yerde. Hesap yok, bulut yok.",more:"Daha fazlası",
+soon_h:"Yeni uygulamalar yolda",soon_p:"Yeni uygulamalar üzerinde çalışılıyor. Yakında tekrar uğra.",
+v1h:"Verilerin sende kalır",v1p:"Mümkün olan her yerde uygulamalar hesapsız çalışır ve sadece cihazında saklar.",
+v2h:"Üç dil",v2p:"Her uygulama Türkçe, Almanca ve İngilizce.",v3h:"Bir uygulama, bir iş",v3p:"Sade tasarım, hemen anlaşılır – gereksiz ekstralar yok.",
+nav_privacy:"Gizlilik",nav_contact:"İletişim"},
+en:{_title:"Umut Polat Apps – Simple apps for everyday life",_desc:"Simple Android apps for everyday life, made in Germany. No account, no data collection.",
+eyebrow:"Android apps from Germany",h1:"Simple apps for everyday life.",lead:"Small, clear Android apps in English, German and Turkish – each made to solve one problem well.",
+mf_tag:"Finance · Android",mf_p:"Private budget book: budgets, loans and installments in one place. No account, no cloud.",more:"Learn more",
+soon_h:"More apps coming",soon_p:"New apps are in the works. Check back soon.",
+v1h:"Your data stays with you",v1p:"Wherever possible, the apps work without an account and store data only on your device.",
+v2h:"Three languages",v2p:"Every app comes in English, German and Turkish.",v3h:"One app, one job",v3p:"Clear, quick to understand – no needless extras.",
+nav_privacy:"Privacy",nav_contact:"Contact"}
+};
+</script>
+<script src="assets/site.js"></script>
+</body>
+</html>
