@@ -1,4 +1,4 @@
-# Umut Polat Apps – web sitesi
+# Exovia – web sitesi
 
 Sade, sunucusuz bir site. Çerez ve takip yok, tüm fontlar ve görseller sitenin içinde.
 
@@ -16,15 +16,15 @@ assets/               stil, dil kodu, fontlar, görseller
 - `[USt-IdNr. …]`: numaran yoksa impressum.html'deki o bölümü sil
 
 ## GitHub Pages'te yayınlama
-1. GitHub → **New repository** → ad: **`umutpolat79.github.io`** → **Public** → Create.
+1. GitHub → **New repository** → ad: **`exovia.github.io`** → **Public** → Create.
    (Finanzapp reposu private kalır, ona dokunma.)
 2. **Add file → Upload files** → bu klasörün **içindekileri** sürükle bırak (`index.html`, `myfinance`, `assets`, `datenschutz.html`, `impressum.html`) → Commit.
 3. **Settings → Pages** → Source: *Deploy from a branch* → `main` / `(root)` → Save.
-4. 1–2 dakika sonra site açılır: **https://umutpolat79.github.io/**
+4. 1–2 dakika sonra site açılır: **https://exovia.github.io/**
 
 ## Play Console'a ekle
-- App-Inhalte → Datenschutzerklärung: `https://umutpolat79.github.io/datenschutz.html#myfinance`
-- Store-Eintrag → Website: `https://umutpolat79.github.io/myfinance/`
+- App-Inhalte → Datenschutzerklärung: `https://exovia.github.io/datenschutz.html#myfinance`
+- Store-Eintrag → Website: `https://exovia.github.io/myfinance/`
 
 ## Yeni uygulama eklemek
 1. `myfinance` klasörünü kopyala (örnek: `yeniapp`), metinleri ve görselleri değiştir.
