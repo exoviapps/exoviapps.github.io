@@ -6,6 +6,7 @@ Sade, sunucusuz bir site. Çerez ve takip yok, tüm fontlar ve görseller siteni
 index.html            ana sayfa: tüm uygulamalar
 myfinance/index.html  MyFinance tanıtım sayfası
 energieverbrauch/     Mein Energieverbrauch tanıtım sayfası (yakında / coming soon)
+assets/img/gozmolasi-icon.svg  Göz Molası / Augenpause ikonu (ana sayfada "yakında" kartı)
 datenschutz.html      gizlilik politikası (site + her uygulama için bir bölüm)
 impressum.html        künye
 assets/               stil, dil kodu, fontlar, görseller
