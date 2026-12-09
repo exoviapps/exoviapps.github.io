@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Augenpause – Augenpausen nach der 20-20-20-Regel</title>
+<meta name="description" content="Augenpause für Android: erinnert an Augenpausen nach der 20-20-20-Regel, auch bei der Arbeit am PC. Blinzel-Erinnerungen, Tipps und Monitor-Anleitung. In 6 Sprachen. Demnächst bei Google Play.">
+<link rel="icon" href="../assets/img/gozmolasi-icon.svg">
+<link rel="apple-touch-icon" href="../assets/img/gozmolasi-icon.svg">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+.btn.disabled{opacity:.75;cursor:default;pointer-events:none}
+.kinds{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.kinds>span{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 12px}
+.kinds b{width:10px;height:10px;border-radius:50%;display:inline-block;background:#2E7D6B}
+.rule{display:flex;gap:10px;margin:22px 0 8px;flex-wrap:wrap}
+.rule div{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 16px;min-width:92px}
+.rule b{display:block;font:700 28px/1 var(--display);color:#2E7D6B}
+.rule span{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M5 3.8v16.4c0 .8.9 1.3 1.6.9l14-8.2c.7-.4.7-1.4 0-1.8l-14-8.2C5.9 2.5 5 3 5 3.8z"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-pc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M5 20V11M12 20V4M19 20v-6M3 20h18"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.8-.9 1.4-2-.4-1 .3-2 1.4-2H17a4 4 0 0 0 4-4c0-5.5-4-10-9-10z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7.5" r="1"/><circle cx="15" cy="8" r="1"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../" data-keep-lang><img src="../assets/img/gozmolasi-icon.svg" alt="" width="34" height="34"><span data-i18n="name">Augenpause</span></a>
+    <div class="langs" role="group" aria-label="Sprache / Dil / Language">
+      <button data-lang="tr" aria-pressed="false">TR</button><button data-lang="de" aria-pressed="true">DE</button><button data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span data-i18n="eyebrow" class="eyebrow">Demnächst bei Google Play</span>
+      <h1 data-i18n="h1">Müde Augen am Bildschirm? <em>Mach öfter Pause.</em></h1>
+      <p data-i18n="lead" class="lead">Alle 20 Minuten 20 Sekunden lang auf etwas schauen, das mindestens 6 Meter entfernt ist. Augenpause erinnert dich daran – am Handy und bei der Arbeit am Computer.</p>
+      <div class="rule" aria-label="20-20-20">
+        <div><b>20</b><span>min</span></div><div><b>20</b><span>s</span></div><div><b>6</b><span>m / 20 ft</span></div>
+      </div>
+      <div class="cta">
+        <span class="btn primary disabled"><svg><use href="#i-play"/></svg><span data-i18n="play">Demnächst bei Google Play</span></span>
+        <a class="btn" href="#funktionen" data-i18n="more">Funktionen ansehen</a>
+      </div>
+      <div class="chips">
+        <span><svg><use href="#i-check"/></svg><b data-i18n="chip1">Kostenlos, alle Funktionen</b></span>
+        <span><svg><use href="#i-check"/></svg><b data-i18n="chip2">Ohne Konto</b></span>
+        <span><svg><use href="#i-check"/></svg><b data-i18n="chip3">Keine Werbung</b></span>
+        <span><svg><use href="#i-check"/></svg><b data-i18n="chip4">6 Sprachen</b></span>
+      </div>
+    </div>
+    <div class="phone"><img src="../assets/img/gm_de_today.svg" data-src-de="../assets/img/gm_de_today.svg" data-src-tr="../assets/img/gm_tr_today.svg" data-src-en="../assets/img/gm_en_today.svg" alt="Augenpause Startseite" width="540" height="1167" data-i18n-attr="alt:alt_home"></div>
+  </div>
+</section>
+
+<section id="funktionen">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-i18n="f_h">Kleine Pausen, entspanntere Augen</h2>
+      <p data-i18n="f_p">Die App misst nur, wie lange dein Bildschirm entsperrt ist. Welche Apps du nutzt, sieht sie nicht.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="ic"><svg><use href="#i-eye"/></svg></div><h3 data-i18n="f1h">20-20-20-Erinnerung</h3><p data-i18n="f1p">Alle 20 Minuten Bildschirmzeit kommt eine Erinnerung: 20 Sekunden in die Ferne schauen. Ein Countdown begleitet dich durch die Pause. Den Abstand stellst du selbst ein.</p></div>
+      <div class="card"><div class="ic"><svg><use href="#i-pc"/></svg></div><h3 data-i18n="f2h">PC-Modus für die Arbeit</h3><p data-i18n="f2p">Du arbeitest am Computer und das Handy liegt auf dem Tisch? Im PC-Modus erinnert dich die App trotzdem im eingestellten Takt.</p></div>
+      <div class="card"><div class="ic"><svg><use href="#i-clock"/></svg></div><h3 data-i18n="f3h">Startet von selbst</h3><p data-i18n="f3p">Arbeitstage und -zeiten einmal eintragen. An diesen Tagen schaltet sich der PC-Modus morgens ein und abends wieder aus.</p></div>
+      <div class="card"><div class="ic"><svg><use href="#i-eye"/></svg></div><h3 data-i18n="f4h">Blinzeln nicht vergessen</h3><p data-i18n="f4p">Am Bildschirm blinzeln wir seltener. Eine leise Erinnerung zwischen den Pausen hilft gegen trockene Augen.</p></div>
+      <div class="card"><div class="ic"><svg><use href="#i-chart"/></svg></div><h3 data-i18n="f5h">Bildschirmzeit im Blick</h3><p data-i18n="f5p">Heutige Handyzeit, die letzten 7 Tage und ein Tageslimit, bei dem du eine Warnung bekommst.</p></div>
+      <div class="card"><div class="ic"><svg><use href="#i-book"/></svg></div><h3 data-i18n="f6h">Wissen für gesunde Augen</h3><p data-i18n="f6p">Monitor richtig einstellen, Abstand und Höhe, Licht und Blendung, trockene Augen, Brille und wann du zum Augenarzt gehen solltest.</p></div>
+      <div class="card"><div class="ic"><svg><use href="#i-phone"/></svg></div><h3 data-i18n="f7h">Handy augenfreundlich</h3><p data-i18n="f7p">Mit einem Tipp die automatische Helligkeit einschalten. Dazu kurze Wege zu Dunkelmodus, Nachtlicht und Schriftgröße.</p></div>
+      <div class="card"><div class="ic"><svg><use href="#i-palette"/></svg></div><h3 data-i18n="f8h">So, wie es dir gefällt</h3><p data-i18n="f8p">7 Farbthemen, Hintergrundfarben und -muster, hell oder dunkel. Sicherung als Datei zum Wiederherstellen.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="shots">
+      <figure><div class="phone"><img src="../assets/img/gm_de_break.svg" data-src-de="../assets/img/gm_de_break.svg" data-src-tr="../assets/img/gm_tr_break.svg" data-src-en="../assets/img/gm_en_break.svg" alt="" width="540" height="1167" loading="lazy"></div><figcaption data-i18n="s1">Die Pause mit Countdown</figcaption></figure>
+      <figure><div class="phone"><img src="../assets/img/gm_de_schedule.svg" data-src-de="../assets/img/gm_de_schedule.svg" data-src-tr="../assets/img/gm_tr_schedule.svg" data-src-en="../assets/img/gm_en_schedule.svg" alt="" width="540" height="1167" loading="lazy"></div><figcaption data-i18n="s2">Arbeitszeiten für den PC-Modus</figcaption></figure>
+      <figure><div class="phone"><img src="../assets/img/gm_de_knowledge.svg" data-src-de="../assets/img/gm_de_knowledge.svg" data-src-tr="../assets/img/gm_tr_knowledge.svg" data-src-en="../assets/img/gm_en_knowledge.svg" alt="" width="540" height="1167" loading="lazy"></div><figcaption data-i18n="s3">Tipps für deine Augen</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-i18n="l_h">In 6 Sprachen</h2>
+      <p data-i18n="l_p">Die Sprache kannst du jederzeit in der App ändern.</p>
+    </div>
+    <div class="kinds">
+      <span><b></b><span>English</span></span>
+      <span><b></b><span>Deutsch</span></span>
+      <span><b></b><span>Türkçe</span></span>
+      <span><b></b><span>Español</span></span>
+      <span><b></b><span>Français</span></span>
+      <span><b></b><span>العربية</span></span>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-i18n="p_h">Deine Daten bleiben <em>bei dir</em>.</h2>
+      <p data-i18n="p_p">Die App hat keinen Server. Bildschirmzeit und Einstellungen bleiben auf deinem Handy.</p>
+    </div>
+    <div class="points">
+      <div class="point"><h3 data-i18n="p1h">Kein Konto</h3><p data-i18n="p1p">Keine Anmeldung, keine E-Mail-Adresse, kein Passwort.</p></div>
+      <div class="point"><h3 data-i18n="p2h">Keine App-Überwachung</h3><p data-i18n="p2p">Die App sieht nicht, welche Apps du öffnest – nur, ob der Bildschirm an ist.</p></div>
+      <div class="point"><h3 data-i18n="p3h">Keine Werbung</h3><p data-i18n="p3p">Alle Funktionen sind für alle kostenlos. Wer möchte, kann freiwillig unterstützen.</p></div>
+      <div class="point"><h3 data-i18n="p4h">Deine Sicherung</h3><p data-i18n="p4p">Speichere deine Einstellungen als Datei und stelle sie jederzeit wieder her.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head"><h2 data-i18n="q_h">Häufige Fragen</h2></div>
+    <div class="faq">
+      <details><summary data-i18n="q1">Wann kommt die App?</summary><p data-i18n="a1">Die App wird gerade getestet und erscheint bald bei Google Play. Sie ist kostenlos, ohne Abo und ohne Werbung.</p></details>
+      <details><summary data-i18n="q2">Was ist die 20-20-20-Regel?</summary><p data-i18n="a2">Alle 20 Minuten Bildschirmarbeit 20 Sekunden lang auf etwas schauen, das etwa 6 Meter (20 Fuß) entfernt ist. So können sich die Augenmuskeln kurz entspannen.</p></details>
+      <details><summary data-i18n="q3">Ersetzt die App einen Arztbesuch?</summary><p data-i18n="a3">Nein. Augenpause gibt allgemeine Erinnerungen und ist kein Medizinprodukt. Wenn die Beschwerden bleiben, geh zum Augenarzt – bei plötzlichen Sehstörungen oder starken Schmerzen sofort.</p></details>
+      <details><summary data-i18n="q4">Kostet die App etwas?</summary><p data-i18n="a4">Nein. Alle Funktionen sind kostenlos. In der App kannst du freiwillig eine kleine Spende über Google Play geben; keine Funktion hängt davon ab.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" style="padding-top:0">
+  <div class="wrap">
+    <h2 data-i18n="end_h">Bald bei Google Play.</h2>
+    <div class="cta"><span class="btn primary disabled"><svg><use href="#i-play"/></svg><span data-i18n="play">Demnächst bei Google Play</span></span></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Exovia · Umut Polat</span>
+    <nav>
+      <a href="../" data-keep-lang data-i18n="nav_apps">Alle Apps</a>
+      <a href="../datenschutz.html" data-i18n="nav_privacy">Datenschutz</a>
+      <a href="../impressum.html">Impressum</a>
+      <a href="mailto:umutpolat79@gmail.com" data-i18n="nav_contact">Kontakt</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+window.I18N = {
+"de": {
+"_title": "Augenpause – Augenpausen nach der 20-20-20-Regel",
+"_desc": "Augenpause für Android: erinnert an Augenpausen nach der 20-20-20-Regel, auch bei der Arbeit am PC. Blinzel-Erinnerungen, Tipps und Monitor-Anleitung. In 6 Sprachen. Demnächst bei Google Play.",
+"name": "Augenpause",
+"eyebrow": "Demnächst bei Google Play",
+"h1": "Müde Augen am Bildschirm? <em>Mach öfter Pause.</em>",
+"lead": "Alle 20 Minuten 20 Sekunden lang auf etwas schauen, das mindestens 6 Meter entfernt ist. Augenpause erinnert dich daran – am Handy und bei der Arbeit am Computer.",
+"play": "Demnächst bei Google Play",
+"more": "Funktionen ansehen",
+"chip1": "Kostenlos, alle Funktionen",
+"chip2": "Ohne Konto",
+"chip3": "Keine Werbung",
+"chip4": "6 Sprachen",
+"alt_home": "Augenpause Startseite",
+"f_h": "Kleine Pausen, entspanntere Augen",
+"f_p": "Die App misst nur, wie lange dein Bildschirm entsperrt ist. Welche Apps du nutzt, sieht sie nicht.",
+"f1h": "20-20-20-Erinnerung",
+"f1p": "Alle 20 Minuten Bildschirmzeit kommt eine Erinnerung: 20 Sekunden in die Ferne schauen. Ein Countdown begleitet dich durch die Pause. Den Abstand stellst du selbst ein.",
+"f2h": "PC-Modus für die Arbeit",
+"f2p": "Du arbeitest am Computer und das Handy liegt auf dem Tisch? Im PC-Modus erinnert dich die App trotzdem im eingestellten Takt.",
+"f3h": "Startet von selbst",
+"f3p": "Arbeitstage und -zeiten einmal eintragen. An diesen Tagen schaltet sich der PC-Modus morgens ein und abends wieder aus.",
+"f4h": "Blinzeln nicht vergessen",
+"f4p": "Am Bildschirm blinzeln wir seltener. Eine leise Erinnerung zwischen den Pausen hilft gegen trockene Augen.",
+"f5h": "Bildschirmzeit im Blick",
+"f5p": "Heutige Handyzeit, die letzten 7 Tage und ein Tageslimit, bei dem du eine Warnung bekommst.",
+"f6h": "Wissen für gesunde Augen",
+"f6p": "Monitor richtig einstellen, Abstand und Höhe, Licht und Blendung, trockene Augen, Brille und wann du zum Augenarzt gehen solltest.",
+"f7h": "Handy augenfreundlich",
+"f7p": "Mit einem Tipp die automatische Helligkeit einschalten. Dazu kurze Wege zu Dunkelmodus, Nachtlicht und Schriftgröße.",
+"f8h": "So, wie es dir gefällt",
+"f8p": "7 Farbthemen, Hintergrundfarben und -muster, hell oder dunkel. Sicherung als Datei zum Wiederherstellen.",
+"s1": "Die Pause mit Countdown",
+"s2": "Arbeitszeiten für den PC-Modus",
+"s3": "Tipps für deine Augen",
+"l_h": "In 6 Sprachen",
+"l_p": "Die Sprache kannst du jederzeit in der App ändern.",
+"p_h": "Deine Daten bleiben <em>bei dir</em>.",
+"p_p": "Die App hat keinen Server. Bildschirmzeit und Einstellungen bleiben auf deinem Handy.",
+"p1h": "Kein Konto",
+"p1p": "Keine Anmeldung, keine E-Mail-Adresse, kein Passwort.",
+"p2h": "Keine App-Überwachung",
+"p2p": "Die App sieht nicht, welche Apps du öffnest – nur, ob der Bildschirm an ist.",
+"p3h": "Keine Werbung",
+"p3p": "Alle Funktionen sind für alle kostenlos. Wer möchte, kann freiwillig unterstützen.",
+"p4h": "Deine Sicherung",
+"p4p": "Speichere deine Einstellungen als Datei und stelle sie jederzeit wieder her.",
+"q_h": "Häufige Fragen",
+"q1": "Wann kommt die App?",
+"a1": "Die App wird gerade getestet und erscheint bald bei Google Play. Sie ist kostenlos, ohne Abo und ohne Werbung.",
+"q2": "Was ist die 20-20-20-Regel?",
+"a2": "Alle 20 Minuten Bildschirmarbeit 20 Sekunden lang auf etwas schauen, das etwa 6 Meter (20 Fuß) entfernt ist. So können sich die Augenmuskeln kurz entspannen.",
+"q3": "Ersetzt die App einen Arztbesuch?",
+"a3": "Nein. Augenpause gibt allgemeine Erinnerungen und ist kein Medizinprodukt. Wenn die Beschwerden bleiben, geh zum Augenarzt – bei plötzlichen Sehstörungen oder starken Schmerzen sofort.",
+"q4": "Kostet die App etwas?",
+"a4": "Nein. Alle Funktionen sind kostenlos. In der App kannst du freiwillig eine kleine Spende über Google Play geben; keine Funktion hängt davon ab.",
+"end_h": "Bald bei Google Play.",
+"nav_apps": "Alle Apps",
+"nav_privacy": "Datenschutz",
+"nav_contact": "Kontakt"
+},
+"tr": {
+"_title": "Göz Molası – 20-20-20 kuralıyla göz molası",
+"_desc": "Android için Göz Molası: 20-20-20 kuralına göre göz molası hatırlatır, bilgisayar başında da. Göz kırpma hatırlatıcısı, ipuçları ve monitör rehberi. 6 dilde. Yakında Google Play'de.",
+"name": "Göz Molası",
+"eyebrow": "Yakında Google Play'de",
+"h1": "Ekrandan gözlerin mi yoruldu? <em>Daha sık mola ver.</em>",
+"lead": "Her 20 dakikada bir, 20 saniye boyunca en az 6 metre uzaktaki bir şeye bak. Göz Molası sana bunu hatırlatır – telefonda da, bilgisayar başında çalışırken de.",
+"play": "Yakında Google Play'de",
+"more": "Özellikleri gör",
+"chip1": "Ücretsiz, tüm özellikler",
+"chip2": "Hesap yok",
+"chip3": "Reklam yok",
+"chip4": "6 dil",
+"alt_home": "Göz Molası ana ekranı",
+"f_h": "Küçük molalar, rahat gözler",
+"f_p": "Uygulama sadece ekranının ne kadar süre açık olduğunu ölçer. Hangi uygulamaları kullandığını görmez.",
+"f1h": "20-20-20 hatırlatıcısı",
+"f1p": "Her 20 dakikalık ekran süresinden sonra hatırlatma gelir: 20 saniye uzağa bak. Geri sayım molada sana eşlik eder. Aralığı kendin ayarlarsın.",
+"f2h": "İş için bilgisayar modu",
+"f2p": "Bilgisayarda çalışıyorsun ve telefon masada mı duruyor? Bilgisayar modunda uygulama yine de ayarladığın aralıkla hatırlatır.",
+"f3h": "Kendiliğinden başlar",
+"f3p": "Çalışma günlerini ve saatlerini bir kez gir. O günlerde bilgisayar modu sabah açılır, akşam kapanır.",
+"f4h": "Göz kırpmayı unutma",
+"f4p": "Ekrana bakarken daha az göz kırparız. Molaların arasında sessiz bir hatırlatma göz kuruluğuna iyi gelir.",
+"f5h": "Ekran süresi gözünün önünde",
+"f5p": "Bugünkü telefon süresi, son 7 gün ve aşınca uyarı aldığın günlük sınır.",
+"f6h": "Göz sağlığı için bilgiler",
+"f6p": "Monitörü doğru ayarlama, mesafe ve yükseklik, ışık ve yansıma, kuru gözler, gözlük ve ne zaman göz doktoruna gitmelisin.",
+"f7h": "Göz dostu telefon",
+"f7p": "Tek dokunuşla otomatik parlaklığı aç. Karanlık mod, gece ışığı ve yazı boyutu ayarlarına kısa yollar.",
+"f8h": "Senin zevkine göre",
+"f8p": "7 renk teması, arka plan rengi ve deseni, açık veya koyu. Ayarlarını dosya olarak yedekle ve geri yükle.",
+"s1": "Geri sayımlı mola",
+"s2": "Bilgisayar modu için çalışma saatleri",
+"s3": "Gözlerin için ipuçları",
+"l_h": "6 dilde",
+"l_p": "Dili uygulamanın içinden istediğin zaman değiştirebilirsin.",
+"p_h": "Verilerin <em>sende kalır</em>.",
+"p_p": "Uygulamanın sunucusu yok. Ekran süren ve ayarların telefonunda kalır.",
+"p1h": "Hesap yok",
+"p1p": "Kayıt yok, e-posta adresi yok, şifre yok.",
+"p2h": "Uygulama takibi yok",
+"p2p": "Hangi uygulamaları açtığını görmez – sadece ekranın açık olup olmadığını bilir.",
+"p3h": "Reklam yok",
+"p3p": "Tüm özellikler herkese ücretsiz. İsteyen gönüllü destek olabilir.",
+"p4h": "Kendi yedeğin",
+"p4p": "Ayarlarını dosya olarak kaydet, istediğin zaman geri yükle.",
+"q_h": "Sık sorulan sorular",
+"q1": "Uygulama ne zaman çıkıyor?",
+"a1": "Uygulama şu an test ediliyor ve yakında Google Play'de olacak. Ücretsiz, abonelik ve reklam yok.",
+"q2": "20-20-20 kuralı nedir?",
+"a2": "Ekran başında her 20 dakikada bir, 20 saniye boyunca yaklaşık 6 metre (20 feet) uzaktaki bir şeye bakmak. Böylece göz kasları kısa bir süre dinlenir.",
+"q3": "Uygulama doktorun yerini tutar mı?",
+"a3": "Hayır. Göz Molası genel hatırlatmalar yapar, tıbbi cihaz değildir. Şikayetlerin geçmezse göz doktoruna git – ani görme değişikliğinde veya şiddetli ağrıda hemen.",
+"q4": "Uygulama ücretli mi?",
+"a4": "Hayır. Tüm özellikler ücretsiz. Uygulamada Google Play üzerinden gönüllü küçük bir bağış yapabilirsin; hiçbir özellik buna bağlı değil.",
+"end_h": "Yakında Google Play'de.",
+"nav_apps": "Tüm uygulamalar",
+"nav_privacy": "Gizlilik",
+"nav_contact": "İletişim"
+},
+"en": {
+"_title": "Eye Break – eye breaks with the 20-20-20 rule",
+"_desc": "Eye Break for Android: reminds you to take eye breaks with the 20-20-20 rule, also while you work at a PC. Blink reminders, tips and a monitor guide. In 6 languages. Coming soon to Google Play.",
+"name": "Eye Break",
+"eyebrow": "Coming soon to Google Play",
+"h1": "Tired eyes from screens? <em>Take more breaks.</em>",
+"lead": "Every 20 minutes, look at something at least 6 metres (20 feet) away for 20 seconds. Eye Break reminds you – on your phone and while you work at a computer.",
+"play": "Coming soon to Google Play",
+"more": "See features",
+"chip1": "Free, every feature",
+"chip2": "No account",
+"chip3": "No ads",
+"chip4": "6 languages",
+"alt_home": "Eye Break home screen",
+"f_h": "Small breaks, relaxed eyes",
+"f_p": "The app only measures how long your screen is unlocked. It does not see which apps you use.",
+"f1h": "20-20-20 reminder",
+"f1p": "After every 20 minutes of screen time you get a reminder: look far away for 20 seconds. A countdown guides you through the break. You choose the interval.",
+"f2h": "PC mode for work",
+"f2p": "Working at a computer while your phone lies on the desk? In PC mode the app still reminds you at your chosen interval.",
+"f3h": "Starts by itself",
+"f3p": "Enter your work days and hours once. On those days PC mode turns on in the morning and off in the evening.",
+"f4h": "Don't forget to blink",
+"f4p": "We blink less at screens. A quiet reminder between breaks helps against dry eyes.",
+"f5h": "Screen time at a glance",
+"f5p": "Today's phone time, the last 7 days and a daily limit that warns you when you pass it.",
+"f6h": "Know-how for healthy eyes",
+"f6p": "Setting up your monitor, distance and height, light and glare, dry eyes, glasses, and when to see an eye doctor.",
+"f7h": "Eye-friendly phone",
+"f7p": "Turn on adaptive brightness with one tap. Plus shortcuts to dark mode, night light and font size.",
+"f8h": "Make it yours",
+"f8p": "7 colour themes, background colours and patterns, light or dark. Save a backup file and restore it any time.",
+"s1": "The break with countdown",
+"s2": "Work hours for PC mode",
+"s3": "Tips for your eyes",
+"l_h": "In 6 languages",
+"l_p": "You can change the language in the app at any time.",
+"p_h": "Your data stays <em>with you</em>.",
+"p_p": "The app has no server. Your screen time and settings stay on your phone.",
+"p1h": "No account",
+"p1p": "No sign-up, no email address, no password.",
+"p2h": "No app tracking",
+"p2p": "It does not see which apps you open – only whether the screen is on.",
+"p3h": "No ads",
+"p3p": "Every feature is free for everyone. If you like, you can chip in voluntarily.",
+"p4h": "Your own backup",
+"p4p": "Save your settings as a file and restore them any time.",
+"q_h": "FAQ",
+"q1": "When will the app be out?",
+"a1": "The app is being tested right now and will be on Google Play soon. It is free, with no subscription and no ads.",
+"q2": "What is the 20-20-20 rule?",
+"a2": "Every 20 minutes of screen work, look at something about 20 feet (6 metres) away for 20 seconds. This lets your eye muscles relax for a moment.",
+"q3": "Does the app replace a doctor?",
+"a3": "No. Eye Break gives general reminders and is not a medical device. If symptoms persist, see an eye doctor – right away for sudden vision changes or severe pain.",
+"q4": "Does the app cost anything?",
+"a4": "No. Every feature is free. In the app you can make a small voluntary donation through Google Play; no feature depends on it.",
+"end_h": "Coming soon to Google Play.",
+"nav_apps": "All apps",
+"nav_privacy": "Privacy",
+"nav_contact": "Contact"
+}
+};
+</script>
+<script src="../assets/site.js"></script>
+</body>
+</html>
