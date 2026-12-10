@@ -90,6 +90,18 @@
           <span class="btn" style="opacity:.75"><svg><use href="#i-play"/></svg><span data-i18n="gm_soon">Demnächst</span></span>
         </div>
       </article>
+      <!-- APP: Mein Zeitkonto -->
+      <article class="card app">
+        <div class="row">
+          <img src="assets/img/zeitkonto-icon.svg" alt="" width="60" height="60">
+          <div><h3>Mein Zeitkonto</h3><p class="tag" data-i18n="zk_tag">Arbeitszeit · Android · Demnächst</p></div>
+        </div>
+        <p class="muted" data-i18n="zk_p">Kommen und Gehen mit einem Tipp, Pausen, Überstunden, Urlaub und Schichten – rechnet wie dein Zeitnachweis. PDF für die Firma. In 8 Sprachen, ohne Konto.</p>
+        <div class="links">
+          <a class="btn primary" href="datenschutz.html#zeitkonto" data-i18n="nav_privacy">Datenschutz</a>
+          <span class="btn" style="opacity:.75"><svg><use href="#i-play"/></svg><span data-i18n="zk_soon">Demnächst</span></span>
+        </div>
+      </article>
       <!-- Neue App: diesen Block kopieren -->
       <article class="card app soon">
         <div class="ic" aria-hidden="true">+</div>
@@ -124,7 +136,7 @@
 
 <script>
 window.I18N = {
-de:{gm_name:"Augenpause",gm_tag:"Gesundheit · Android · Demnächst",gm_p:"Erinnert dich an Augenpausen nach der 20-20-20-Regel, auch bei der Arbeit am PC. Dazu Blinzel-Erinnerungen, Tipps für gesunde Augen und eine Anleitung zum Einrichten des Monitors. In 6 Sprachen, ohne Internet, ohne Datensammeln.",gm_soon:"Demnächst",
+de:{zk_tag:"Arbeitszeit · Android · Demnächst",zk_p:"Kommen und Gehen mit einem Tipp, Pausen, Überstunden, Urlaub und Schichten – rechnet wie dein Zeitnachweis. PDF für die Firma. In 8 Sprachen, ohne Konto.",zk_soon:"Demnächst",gm_name:"Augenpause",gm_tag:"Gesundheit · Android · Demnächst",gm_p:"Erinnert dich an Augenpausen nach der 20-20-20-Regel, auch bei der Arbeit am PC. Dazu Blinzel-Erinnerungen, Tipps für gesunde Augen und eine Anleitung zum Einrichten des Monitors. In 6 Sprachen, ohne Internet, ohne Datensammeln.",gm_soon:"Demnächst",
 ev_tag:"Energie · Android · Demnächst",ev_p:"Strom, Gas, Heizöl, Pellets und Wasser: Zähler ablesen, Kosten nach Tarif und Nachzahlung im Voraus sehen.",ev_soon:"Demnächst",_title:"Exovia – Einfache Apps für den Alltag",_desc:"Einfache Android-Apps für den Alltag, entwickelt in Deutschland. Ohne Konto, ohne Datensammeln.",
 eyebrow:"Android-Apps aus Deutschland",h1:"Einfache Apps für den Alltag.",lead:"Kleine, klare Android-Apps in mindestens drei Sprachen – gemacht, um ein Problem gut zu lösen.",
 mf_tag:"Finanzen · Android",mf_p:"Privates Haushaltsbuch: Budget, Kredite und Raten im Blick. Ohne Konto, ohne Cloud.",more:"Mehr erfahren",
@@ -132,7 +144,7 @@ soon_h:"Weitere Apps folgen",soon_p:"Neue Apps sind in Arbeit. Schau bald wieder
 v1h:"Deine Daten bleiben bei dir",v1p:"Wo es geht, arbeiten die Apps ohne Konto und speichern nur auf deinem Gerät.",
 v2h:"Mindestens drei Sprachen",v2p:"Jede App gibt es mindestens auf Deutsch, Türkisch und Englisch – manche in noch mehr Sprachen.",v3h:"Eine App, eine Aufgabe",v3p:"Klar aufgebaut und schnell verstanden – ohne unnötige Extras.",
 nav_privacy:"Datenschutz",nav_contact:"Kontakt"},
-tr:{gm_name:"Göz Molası",gm_tag:"Sağlık · Android · Yakında",gm_p:"20-20-20 kuralına göre göz molası hatırlatır, bilgisayar başında çalışırken de. Göz kırpma hatırlatıcısı, göz sağlığı ipuçları ve monitör ayarlama rehberi. 6 dilde, internetsiz, veri toplamadan.",gm_soon:"Yakında",
+tr:{zk_tag:"Mesai · Android · Yakında",zk_p:"Tek dokunuşla giriş/çıkış, molalar, fazla mesai, izin ve vardiyalar – Zeitnachweis'in gibi hesaplar. Firma için PDF. 8 dilde, hesapsız.",zk_soon:"Yakında",gm_name:"Göz Molası",gm_tag:"Sağlık · Android · Yakında",gm_p:"20-20-20 kuralına göre göz molası hatırlatır, bilgisayar başında çalışırken de. Göz kırpma hatırlatıcısı, göz sağlığı ipuçları ve monitör ayarlama rehberi. 6 dilde, internetsiz, veri toplamadan.",gm_soon:"Yakında",
 ev_tag:"Enerji · Android · Yakında",ev_p:"Elektrik, gaz, kalorifer yakıtı, pelet ve su: sayacı oku, tarifeye göre maliyeti ve ek ödemeyi önceden gör.",ev_soon:"Yakında",_title:"Exovia – Günlük hayat için sade uygulamalar",_desc:"Almanya'da geliştirilen, günlük hayat için sade Android uygulamaları. Hesap yok, veri toplama yok.",
 eyebrow:"Almanya'dan Android uygulamaları",h1:"Günlük hayat için sade uygulamalar.",lead:"En az üç dilde, küçük ve anlaşılır Android uygulamaları – her biri bir sorunu iyi çözmek için.",
 mf_tag:"Finans · Android",mf_p:"Kişisel bütçe defteri: bütçe, kredi ve taksitler tek yerde. Hesap yok, bulut yok.",more:"Daha fazlası",
@@ -140,7 +152,7 @@ soon_h:"Yeni uygulamalar yolda",soon_p:"Yeni uygulamalar üzerinde çalışılı
 v1h:"Verilerin sende kalır",v1p:"Mümkün olan her yerde uygulamalar hesapsız çalışır ve sadece cihazında saklar.",
 v2h:"En az üç dil",v2p:"Her uygulama en az Türkçe, Almanca ve İngilizce – bazıları daha fazla dilde.",v3h:"Bir uygulama, bir iş",v3p:"Sade tasarım, hemen anlaşılır – gereksiz ekstralar yok.",
 nav_privacy:"Gizlilik",nav_contact:"İletişim"},
-en:{gm_name:"Eye Break",gm_tag:"Health · Android · Coming soon",gm_p:"Reminds you to take eye breaks with the 20-20-20 rule, including while you work at a PC. Plus blink reminders, eye-health tips and a monitor setup guide. In 6 languages, no internet, no data collection.",gm_soon:"Coming soon",
+en:{zk_tag:"Working time · Android · Coming soon",zk_p:"Clock in and out with one tap, breaks, overtime, vacation and shifts – calculates like your company time report. PDF for your employer. In 8 languages, no account.",zk_soon:"Coming soon",gm_name:"Eye Break",gm_tag:"Health · Android · Coming soon",gm_p:"Reminds you to take eye breaks with the 20-20-20 rule, including while you work at a PC. Plus blink reminders, eye-health tips and a monitor setup guide. In 6 languages, no internet, no data collection.",gm_soon:"Coming soon",
 ev_tag:"Energy · Android · Coming soon",ev_p:"Electricity, gas, heating oil, pellets and water: read the meter, see cost by tariff and back-payments in advance.",ev_soon:"Coming soon",_title:"Exovia – Simple apps for everyday life",_desc:"Simple Android apps for everyday life, made in Germany. No account, no data collection.",
 eyebrow:"Android apps from Germany",h1:"Simple apps for everyday life.",lead:"Small, clear Android apps in at least three languages – each made to solve one problem well.",
 mf_tag:"Finance · Android",mf_p:"Private budget book: budgets, loans and installments in one place. No account, no cloud.",more:"Learn more",
