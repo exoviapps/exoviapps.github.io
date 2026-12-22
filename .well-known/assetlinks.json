@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.exovia.okey",
+      "sha256_cert_fingerprints": [
+        "FB:BD:1A:79:6C:AA:0D:4B:5C:F9:1F:7A:71:DB:16:5F:53:59:66:52:39:96:04:EC:14:09:5F:49:98:52:D6:D3"
+      ]
+    }
+  }
+]

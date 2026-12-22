@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exovia Okey – Masaya davet</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Exovia Okey masasına davet edildin. Katılmak için dokun.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Exovia">
+<meta property="og:title" content="Exovia Okey – Masaya davet 🀄">
+<meta property="og:description" content="Katılmak için dokun · Zum Mitspielen antippen · Tap to join">
+<meta property="og:image" content="https://exoviapps.github.io/assets/img/og_okey.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/apple-touch-icon.png">
+<style>
+  :root { --gold:#FFD66B; --ink:#F1F7F2; --muted:rgba(241,247,242,.72); }
+  * { box-sizing:border-box }
+  html,body { margin:0; min-height:100%; }
+  body {
+    font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink);
+    background:radial-gradient(ellipse at 50% 35%, #3A9A5E 0%, #1B6B3E 45%, #0B3A20 100%) fixed;
+    display:flex; align-items:center; justify-content:center; padding:24px;
+  }
+  .card { width:100%; max-width:420px; text-align:center; background:rgba(0,0,0,.28); border:1px solid rgba(255,255,255,.12);
+    border-radius:22px; padding:28px 22px; box-shadow:0 20px 50px rgba(0,0,0,.35) }
+  .tiles { display:flex; gap:10px; justify-content:center; margin-bottom:18px }
+  .tile { width:46px; height:62px; border-radius:7px; background:linear-gradient(#FFFDF6,#EFE5CC); box-shadow:0 4px 0 #0A3019;
+    display:flex; flex-direction:column; align-items:center; justify-content:center; font:800 28px/1 system-ui,sans-serif }
+  .tile i { width:9px; height:9px; border-radius:50%; margin-top:6px; display:block }
+  h1 { font-size:24px; margin:0 0 6px; color:var(--gold) }
+  p { margin:6px 0; color:var(--muted) }
+  .code { font:800 40px/1.1 system-ui,sans-serif; letter-spacing:8px; color:#fff; margin:14px 0 4px }
+  .btn { display:block; width:100%; margin-top:18px; padding:15px 18px; border-radius:14px; border:0; text-decoration:none;
+    font:700 18px/1 system-ui,sans-serif; color:#2A1C00; background:linear-gradient(#FFE07A,#F0A818); box-shadow:0 6px 16px rgba(0,0,0,.3) }
+  .btn.ghost { background:rgba(255,255,255,.1); color:#fff; border:1px solid rgba(255,255,255,.25); font-size:15px; box-shadow:none }
+  .note { font-size:13px; margin-top:16px }
+  .hidden { display:none }
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="tiles">
+    <div class="tile" style="color:#D8262E">7<i style="background:#D8262E"></i></div>
+    <div class="tile" style="color:#232323">7<i style="background:#232323"></i></div>
+    <div class="tile" style="color:#1E6FD9">7<i style="background:#1E6FD9"></i></div>
+    <div class="tile" style="color:#E8921A">7<i style="background:#E8921A"></i></div>
+  </div>
+  <h1 id="title"></h1>
+  <p id="lead"></p>
+  <div id="codebox" class="hidden"><p id="codeLabel"></p><div class="code" id="code"></div></div>
+  <p id="wifi" class="hidden"></p>
+  <a class="btn" id="open" href="#"></a>
+  <div id="noapp" class="hidden">
+    <p class="note" id="noappText"></p>
+    <a class="btn ghost" id="store" href="https://play.google.com/store/apps/details?id=com.exovia.okey"></a>
+  </div>
+  <p class="note" id="android"></p>
+</main>
+<script>
+(function () {
+  var T = {
+    tr: { title:"Okey masasına davetlisin!", lead:"Exovia Okey'de bir masa seni bekliyor.", code:"Masa kodu", wifi:"Ev masası: telefonun davet edenle aynı Wi‑Fi'de olmalı.", open:"Masaya katıl", noapp:"Exovia Okey bu telefonda yüklü değil gibi görünüyor. Yükledikten sonra bu linke tekrar dokun.", store:"Exovia Okey'i indir", android:"Sadece Android için." },
+    de: { title:"Du bist an den Okey-Tisch eingeladen!", lead:"Bei Exovia Okey wartet ein Tisch auf dich.", code:"Tisch-Code", wifi:"Tisch zu Hause: dein Handy muss im selben WLAN sein wie das des Gastgebers.", open:"Mitspielen", noapp:"Exovia Okey scheint auf diesem Handy nicht installiert zu sein. Nach der Installation diesen Link noch einmal antippen.", store:"Exovia Okey holen", android:"Nur für Android." },
+    en: { title:"You're invited to an Okey table!", lead:"A table is waiting for you in Exovia Okey.", code:"Table code", wifi:"Home table: your phone must be on the same Wi‑Fi as the host's.", open:"Join the table", noapp:"Exovia Okey doesn't seem to be installed on this phone. After installing it, tap this link again.", store:"Get Exovia Okey", android:"Android only." },
+    ar: { title:"أنت مدعو إلى طاولة أوكي!", lead:"طاولة بانتظارك في Exovia Okey.", code:"رمز الطاولة", wifi:"طاولة منزلية: يجب أن يكون هاتفك على نفس شبكة Wi‑Fi.", open:"انضم إلى الطاولة", noapp:"يبدو أن Exovia Okey غير مثبت على هذا الهاتف. بعد التثبيت اضغط على هذا الرابط مرة أخرى.", store:"احصل على Exovia Okey", android:"لأندرويد فقط." },
+    az: { title:"Okey masasına dəvətlisən!", lead:"Exovia Okey-də bir masa səni gözləyir.", code:"Masa kodu", wifi:"Ev masası: telefonun dəvət edənlə eyni Wi‑Fi-da olmalıdır.", open:"Masaya qoşul", noapp:"Exovia Okey bu telefonda quraşdırılmayıb. Quraşdırdıqdan sonra bu linkə yenidən toxun.", store:"Exovia Okey-i yüklə", android:"Yalnız Android üçün." },
+    ru: { title:"Тебя приглашают за стол окей!", lead:"В Exovia Okey тебя ждёт стол.", code:"Код стола", wifi:"Домашний стол: телефон должен быть в той же сети Wi‑Fi, что и у хозяина.", open:"Присоединиться", noapp:"Похоже, Exovia Okey не установлен на этом телефоне. После установки нажми на эту ссылку ещё раз.", store:"Скачать Exovia Okey", android:"Только для Android." }
+  };
+  var lang = (navigator.language || "en").slice(0, 2).toLowerCase();
+  var t = T[lang] || T.en;
+  if (lang === "ar") document.documentElement.dir = "rtl";
+  document.documentElement.lang = T[lang] ? lang : "en";
+
+  var q = new URLSearchParams(location.search);
+  var code = (q.get("code") || "").replace(/\D/g, "").slice(0, 6);
+  var wifi = (q.get("wifi") || "").match(/^\d{1,3}(\.\d{1,3}){3}$/) ? q.get("wifi") : "";
+  var query = code ? "code=" + code : (wifi ? "wifi=" + wifi : "");
+
+  var $ = function (id) { return document.getElementById(id); };
+  $("title").textContent = t.title;
+  $("lead").textContent = t.lead;
+  $("open").textContent = t.open;
+  $("noappText").textContent = t.noapp;
+  $("store").textContent = t.store;
+  $("android").textContent = t.android;
+  if (code) { $("codebox").classList.remove("hidden"); $("codeLabel").textContent = t.code; $("code").textContent = code; }
+  if (wifi) { $("wifi").classList.remove("hidden"); $("wifi").textContent = t.wifi; }
+
+  // Opens the app at the table; if it is not installed, Android comes back here with noapp=1.
+  var back = location.origin + location.pathname + "?" + query + "&noapp=1";
+  var intent = "intent://join?" + query + "#Intent;scheme=exoviaokey;package=com.exovia.okey;S.browser_fallback_url=" + encodeURIComponent(back) + ";end";
+  var isAndroid = /android/i.test(navigator.userAgent);
+  $("open").href = isAndroid ? intent : "exoviaokey://join?" + query;
+
+  if (q.get("noapp") === "1") {
+    $("noapp").classList.remove("hidden");
+  } else if (isAndroid && query) {
+    // Try at once; the button stays for browsers that ask first.
+    setTimeout(function () { location.href = intent; }, 300);
+  }
+})();
+</script>
+</body>
+</html>
