@@ -3,7 +3,12 @@
 Sade, sunucusuz bir site. Çerez ve takip yok, tüm fontlar ve görseller sitenin içinde.
 
 ```
-index.html            ana sayfa: tüm uygulamalar
+index.html            ana sayfa: iki kutu (Uygulamalar / Oyunlar) + yayındaki uygulamalar
+apps/index.html       uygulama listesi (üstte yayında, altta yakında)
+games/index.html      oyun listesi
+okey/index.html       Exovia Okey tanıtım sayfası (okey/join.html = masa daveti, dokunma)
+cayevi/index.html     Çay Evi tanıtım sayfası (2. dükkânın ne olduğunu asla yazma)
+assets/hub.css        ana sayfa, listeler ve oyun sayfalarının stili
 myfinance/index.html  MyFinance tanıtım sayfası
 energieverbrauch/     Mein Energieverbrauch tanıtım sayfası (yakında / coming soon)
 augenpause/           Göz Molası / Augenpause tanıtım sayfası (yakında); görseller assets/img/gm_*.svg
@@ -31,7 +36,7 @@ assets/               stil, dil kodu, fontlar, görseller
 
 ## Yeni uygulama eklemek
 1. `myfinance` klasörünü kopyala (örnek: `yeniapp`), metinleri ve görselleri değiştir.
-2. `index.html` içinde `<!-- APP: MyFinance -->` kartını kopyala, yeni uygulamaya göre düzenle.
+2. `apps/index.html` (oyunsa `games/index.html`) içinde bir `class="item"` satırını kopyala, metinleri `window.I18N` içinde TR/DE/EN ekle. Yayına girince `index.html` listesine de koy.
 3. `datenschutz.html` dosyasına yeni uygulama için bir bölüm ekle (`id="yeniapp"`).
 
 Dil: Sayfa tarayıcının diline göre açılır (TR / DE / diğerleri EN). Metinler her sayfanın altındaki `window.I18N` içinde.

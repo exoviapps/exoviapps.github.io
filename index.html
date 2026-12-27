@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="dEfmh3jTtbWePiY7I_ft_L-qkQdAaf91m77MdZqLmUM" />
 <title>Exovia – Einfache Apps für den Alltag</title>
-<meta name="description" content="Einfache Android-Apps für den Alltag, entwickelt in Deutschland. Ohne Konto, ohne Datensammeln.">
+<meta name="description" content="Einfache Android-Apps und Spiele, entwickelt in Deutschland. Ohne Konto, ohne Datensammeln.">
 <link rel="canonical" href="https://exoviapps.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Exovia">
 <meta property="og:title" content="Exovia – Einfache Apps für den Alltag">
-<meta property="og:description" content="Einfache Android-Apps für den Alltag, entwickelt in Deutschland. Ohne Konto, ohne Datensammeln.">
+<meta property="og:description" content="Einfache Android-Apps und Spiele, entwickelt in Deutschland. Ohne Konto, ohne Datensammeln.">
 <meta property="og:url" content="https://exoviapps.github.io/">
 <meta property="og:image" content="https://exoviapps.github.io/assets/img/og_exovia.jpg">
 <meta property="og:image:width" content="1200">
@@ -20,28 +20,15 @@
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/site.css">
-<style>
-.hub-hero{padding:72px 0 40px}
-.hub-logo{display:block;width:96px;height:96px;border-radius:24px;margin-bottom:22px;box-shadow:0 0 40px #22D3EE33}
-.hub-hero .lead{font-size:19px;color:var(--ink2);margin-top:18px;max-width:36em}
-.apps{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
-.app{display:flex;flex-direction:column;gap:14px}
-.app .row{display:flex;gap:14px;align-items:center}
-.app img{width:60px;height:60px;border-radius:16px}
-.app h3{font-size:21px}
-.app .tag{font:600 13px/1 var(--body);color:var(--muted);margin-top:6px}
-.app p{margin:0}
-.app .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
-.app .btn{padding:12px 16px;font-size:15px;border-radius:12px}
-.soon{border-style:dashed;background:transparent;justify-content:center;align-items:flex-start;min-height:220px}
-.soon .ic{width:60px;height:60px;border-radius:16px;background:var(--surface2);display:flex;align-items:center;justify-content:center;color:var(--accent);font:600 30px/1 var(--display)}
-.values{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-@media (max-width:760px){.values{grid-template-columns:1fr}.hub-hero{padding-top:44px}}
-</style>
+<link rel="stylesheet" href="assets/hub.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M5 3.8v16.4c0 .8.9 1.3 1.6.9l14-8.2c.7-.4.7-1.4 0-1.8l-14-8.2C5.9 2.5 5 3 5 3.8z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-apps" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"/></symbol>
+  <symbol id="i-game" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 7h9A4.5 4.5 0 0 1 21 11.5l.4 3.6a2.6 2.6 0 0 1-4.6 1.9L15.200 15H8.800l-1.600 2a2.600 2.600 0 0 1-4.600-1.900L3 11.500A4.500 4.500 0 0 1 7.500 7z"/><path d="M8 9.700v3M6.500 11.200h3M15.500 11.200h.01M17.500 11.200h.01"/></symbol>
 </defs></svg>
 
 <header class="top">
@@ -63,68 +50,30 @@
   </div>
 </section>
 
-<section style="padding-top:0">
+<section class="tight">
   <div class="wrap">
-    <div class="apps">
-      <!-- APP: MyFinance -->
-      <article class="card app">
-        <div class="row">
-          <img src="assets/img/icon.png" alt="" width="60" height="60">
-          <div><h3>MyFinance</h3><p class="tag" data-i18n="mf_tag">Finanzen · Android</p></div>
-        </div>
-        <p class="muted" data-i18n="mf_p">Privates Haushaltsbuch: Budget, Kredite und Raten im Blick. Ohne Konto, ohne Cloud.</p>
-        <div class="links">
-          <a class="btn primary" href="myfinance/" data-keep-lang data-i18n="more">Mehr erfahren</a>
-          <a class="btn" href="https://play.google.com/store/apps/details?id=de.myfinance.app" rel="noopener"><svg><use href="#i-play"/></svg>Google Play</a>
-        </div>
-      </article>
-      <!-- APP: Mein Energieverbrauch -->
-      <article class="card app">
-        <div class="row">
-          <img src="assets/img/energie-icon.svg" alt="" width="60" height="60">
-          <div><h3>Mein Energieverbrauch</h3><p class="tag" data-i18n="ev_tag">Energie · Android</p></div>
-        </div>
-        <p class="muted" data-i18n="ev_p">Strom, Gas, Heizöl, Pellets und Wasser: Zähler ablesen, Kosten nach Tarif und Nachzahlung im Voraus sehen.</p>
-        <div class="links">
-          <a class="btn primary" href="energieverbrauch/" data-keep-lang data-i18n="more">Mehr erfahren</a>
-          <a class="btn" href="https://play.google.com/store/apps/details?id=com.exovia.energie" rel="noopener"><svg><use href="#i-play"/></svg>Google Play</a>
-        </div>
-      </article>
-      <!-- APP: Göz Molası / Augenpause / Eye Break -->
-      <article class="card app">
-        <div class="row">
-          <img src="assets/img/gozmolasi-icon.svg" alt="" width="60" height="60">
-          <div><h3 data-i18n="gm_name">Augenpause</h3><p class="tag" data-i18n="gm_tag">Gesundheit · Android · Demnächst</p></div>
-        </div>
-        <p class="muted" data-i18n="gm_p">Erinnert dich an Augenpausen nach der 20-20-20-Regel, auch bei der Arbeit am PC. Dazu Blinzel-Erinnerungen, Tipps für gesunde Augen und eine Anleitung zum Einrichten des Monitors. In 6 Sprachen, ohne Internet, ohne Datensammeln.</p>
-        <div class="links">
-          <a class="btn primary" href="augenpause/" data-keep-lang data-i18n="more">Mehr erfahren</a>
-          <span class="btn" style="opacity:.75"><svg><use href="#i-play"/></svg><span data-i18n="gm_soon">Demnächst</span></span>
-        </div>
-      </article>
-      <!-- APP: Mein Zeitkonto -->
-      <article class="card app">
-        <div class="row">
-          <img src="assets/img/zeitkonto-icon.svg" alt="" width="60" height="60">
-          <div><h3>Mein Zeitkonto</h3><p class="tag" data-i18n="zk_tag">Arbeitszeit · Android · Demnächst</p></div>
-        </div>
-        <p class="muted" data-i18n="zk_p">Kommen und Gehen mit einem Tipp, Pausen, Überstunden, Urlaub und Schichten – rechnet wie dein Zeitnachweis. PDF für die Firma. In 8 Sprachen, ohne Konto.</p>
-        <div class="links">
-          <a class="btn primary" href="datenschutz.html#zeitkonto" data-i18n="nav_privacy">Datenschutz</a>
-          <span class="btn" style="opacity:.75"><svg><use href="#i-play"/></svg><span data-i18n="zk_soon">Demnächst</span></span>
-        </div>
-      </article>
-      <!-- Neue App: diesen Block kopieren -->
-      <article class="card app soon">
-        <div class="ic" aria-hidden="true">+</div>
-        <h3 data-i18n="soon_h">Weitere Apps folgen</h3>
-        <p class="muted" data-i18n="soon_p">Neue Apps sind in Arbeit. Schau bald wieder vorbei.</p>
-      </article>
+    <div class="cats">
+      <a class="cat" href="apps/" data-keep-lang><span class="ic"><svg><use href="#i-apps"/></svg></span><h2 data-i18n="cat_apps">Apps</h2><p data-i18n="ca_p">Finanzen, Energie, Augen, Arbeitszeit</p></a>
+      <a class="cat" href="games/" data-keep-lang><span class="ic"><svg><use href="#i-game"/></svg></span><h2 data-i18n="cat_games">Spiele</h2><p data-i18n="cg_p">Okey, Karten und ein Teehaus</p></a>
+    </div>
+    <h2 class="gh" data-i18n="live">Jetzt bei Google Play</h2>
+    <!-- Yayındaki uygulamalar -->
+    <div class="list">
+      <a class="item" href="myfinance/" data-keep-lang>
+        <img src="assets/img/icon.png" alt="" width="56" height="56">
+        <div class="tx"><div class="nm"><h3>MyFinance</h3><span class="st on" data-i18n="st_live">Verfügbar</span></div><p data-i18n="mf_s">Haushaltsbuch: Budget, Kredite und Raten im Blick.</p></div>
+        <svg class="go" aria-hidden="true"><use href="#i-go"/></svg>
+      </a>
+      <a class="item" href="energieverbrauch/" data-keep-lang>
+        <img src="assets/img/energie-icon.svg" alt="" width="56" height="56">
+        <div class="tx"><div class="nm"><h3>Mein Energieverbrauch</h3><span class="st on" data-i18n="st_live">Verfügbar</span></div><p data-i18n="ev_s">Strom, Gas, Heizöl, Pellets und Wasser: Verbrauch und Kosten.</p></div>
+        <svg class="go" aria-hidden="true"><use href="#i-go"/></svg>
+      </a>
     </div>
   </div>
 </section>
 
-<section style="padding-top:0">
+<section class="tight">
   <div class="wrap">
     <div class="values">
       <div class="card"><h3 data-i18n="v1h">Deine Daten bleiben bei dir</h3><p data-i18n="v1p">Wo es geht, arbeiten die Apps ohne Konto und speichern nur auf deinem Gerät.</p></div>
@@ -148,30 +97,9 @@
 
 <script>
 window.I18N = {
-de:{zk_tag:"Arbeitszeit · Android · Demnächst",zk_p:"Kommen und Gehen mit einem Tipp, Pausen, Überstunden, Urlaub und Schichten – rechnet wie dein Zeitnachweis. PDF für die Firma. In 8 Sprachen, ohne Konto.",zk_soon:"Demnächst",gm_name:"Augenpause",gm_tag:"Gesundheit · Android · Demnächst",gm_p:"Erinnert dich an Augenpausen nach der 20-20-20-Regel, auch bei der Arbeit am PC. Dazu Blinzel-Erinnerungen, Tipps für gesunde Augen und eine Anleitung zum Einrichten des Monitors. In 6 Sprachen, ohne Internet, ohne Datensammeln.",gm_soon:"Demnächst",
-ev_tag:"Energie · Android",ev_p:"Strom, Gas, Heizöl, Pellets und Wasser: Zähler ablesen, Kosten nach Tarif und Nachzahlung im Voraus sehen.",ev_soon:"Demnächst",_title:"Exovia – Einfache Apps für den Alltag",_desc:"Einfache Android-Apps für den Alltag, entwickelt in Deutschland. Ohne Konto, ohne Datensammeln.",
-eyebrow:"Android-Apps aus Deutschland",h1:"Einfache Apps für den Alltag.",lead:"Kleine, klare Android-Apps in mindestens drei Sprachen – gemacht, um ein Problem gut zu lösen.",
-mf_tag:"Finanzen · Android",mf_p:"Privates Haushaltsbuch: Budget, Kredite und Raten im Blick. Ohne Konto, ohne Cloud.",more:"Mehr erfahren",
-soon_h:"Weitere Apps folgen",soon_p:"Neue Apps sind in Arbeit. Schau bald wieder vorbei.",
-v1h:"Deine Daten bleiben bei dir",v1p:"Wo es geht, arbeiten die Apps ohne Konto und speichern nur auf deinem Gerät.",
-v2h:"Mindestens drei Sprachen",v2p:"Jede App gibt es mindestens auf Deutsch, Türkisch und Englisch – manche in noch mehr Sprachen.",v3h:"Eine App, eine Aufgabe",v3p:"Klar aufgebaut und schnell verstanden – ohne unnötige Extras.",
-nav_privacy:"Datenschutz",nav_contact:"Kontakt"},
-tr:{zk_tag:"Mesai · Android · Yakında",zk_p:"Tek dokunuşla giriş/çıkış, molalar, fazla mesai, izin ve vardiyalar – Zeitnachweis'in gibi hesaplar. Firma için PDF. 8 dilde, hesapsız.",zk_soon:"Yakında",gm_name:"Göz Molası",gm_tag:"Sağlık · Android · Yakında",gm_p:"20-20-20 kuralına göre göz molası hatırlatır, bilgisayar başında çalışırken de. Göz kırpma hatırlatıcısı, göz sağlığı ipuçları ve monitör ayarlama rehberi. 6 dilde, internetsiz, veri toplamadan.",gm_soon:"Yakında",
-ev_tag:"Enerji · Android",ev_p:"Elektrik, gaz, kalorifer yakıtı, pelet ve su: sayacı oku, tarifeye göre maliyeti ve ek ödemeyi önceden gör.",ev_soon:"Yakında",_title:"Exovia – Günlük hayat için sade uygulamalar",_desc:"Almanya'da geliştirilen, günlük hayat için sade Android uygulamaları. Hesap yok, veri toplama yok.",
-eyebrow:"Almanya'dan Android uygulamaları",h1:"Günlük hayat için sade uygulamalar.",lead:"En az üç dilde, küçük ve anlaşılır Android uygulamaları – her biri bir sorunu iyi çözmek için.",
-mf_tag:"Finans · Android",mf_p:"Kişisel bütçe defteri: bütçe, kredi ve taksitler tek yerde. Hesap yok, bulut yok.",more:"Daha fazlası",
-soon_h:"Yeni uygulamalar yolda",soon_p:"Yeni uygulamalar üzerinde çalışılıyor. Yakında tekrar uğra.",
-v1h:"Verilerin sende kalır",v1p:"Mümkün olan her yerde uygulamalar hesapsız çalışır ve sadece cihazında saklar.",
-v2h:"En az üç dil",v2p:"Her uygulama en az Türkçe, Almanca ve İngilizce – bazıları daha fazla dilde.",v3h:"Bir uygulama, bir iş",v3p:"Sade tasarım, hemen anlaşılır – gereksiz ekstralar yok.",
-nav_privacy:"Gizlilik",nav_contact:"İletişim"},
-en:{zk_tag:"Working time · Android · Coming soon",zk_p:"Clock in and out with one tap, breaks, overtime, vacation and shifts – calculates like your company time report. PDF for your employer. In 8 languages, no account.",zk_soon:"Coming soon",gm_name:"Eye Break",gm_tag:"Health · Android · Coming soon",gm_p:"Reminds you to take eye breaks with the 20-20-20 rule, including while you work at a PC. Plus blink reminders, eye-health tips and a monitor setup guide. In 6 languages, no internet, no data collection.",gm_soon:"Coming soon",
-ev_tag:"Energy · Android",ev_p:"Electricity, gas, heating oil, pellets and water: read the meter, see cost by tariff and back-payments in advance.",ev_soon:"Coming soon",_title:"Exovia – Simple apps for everyday life",_desc:"Simple Android apps for everyday life, made in Germany. No account, no data collection.",
-eyebrow:"Android apps from Germany",h1:"Simple apps for everyday life.",lead:"Small, clear Android apps in at least three languages – each made to solve one problem well.",
-mf_tag:"Finance · Android",mf_p:"Private budget book: budgets, loans and installments in one place. No account, no cloud.",more:"Learn more",
-soon_h:"More apps coming",soon_p:"New apps are in the works. Check back soon.",
-v1h:"Your data stays with you",v1p:"Wherever possible, the apps work without an account and store data only on your device.",
-v2h:"At least three languages",v2p:"Every app comes in at least English, German and Turkish – some in even more languages.",v3h:"One app, one job",v3p:"Clear, quick to understand – no needless extras.",
-nav_privacy:"Privacy",nav_contact:"Contact"}
+de:{"nav_privacy": "Datenschutz", "nav_contact": "Kontakt", "live": "Jetzt bei Google Play", "st_live": "Verfügbar", "cat_apps": "Apps", "cat_games": "Spiele", "_title": "Exovia – Einfache Apps für den Alltag", "_desc": "Einfache Android-Apps und Spiele, entwickelt in Deutschland. Ohne Konto, ohne Datensammeln.", "eyebrow": "Android-Apps aus Deutschland", "h1": "Einfache Apps für den Alltag.", "lead": "Kleine, klare Android-Apps in mindestens drei Sprachen – gemacht, um ein Problem gut zu lösen.", "ca_p": "Finanzen, Energie, Augen, Arbeitszeit", "cg_p": "Okey, Karten und ein Teehaus", "v1h": "Deine Daten bleiben bei dir", "v1p": "Wo es geht, arbeiten die Apps ohne Konto und speichern nur auf deinem Gerät.", "v2h": "Mindestens drei Sprachen", "v2p": "Jede App gibt es mindestens auf Deutsch, Türkisch und Englisch – manche in noch mehr Sprachen.", "v3h": "Eine App, eine Aufgabe", "v3p": "Klar aufgebaut und schnell verstanden – ohne unnötige Extras.", "mf_s": "Haushaltsbuch: Budget, Kredite und Raten im Blick.", "ev_s": "Strom, Gas, Heizöl, Pellets und Wasser: Verbrauch und Kosten."},
+tr:{"nav_privacy": "Gizlilik", "nav_contact": "İletişim", "live": "Google Play'de yayında", "st_live": "Yayında", "cat_apps": "Uygulamalar", "cat_games": "Oyunlar", "_title": "Exovia – Günlük hayat için sade uygulamalar", "_desc": "Almanya'da geliştirilen sade Android uygulamaları ve oyunlar. Hesap yok, veri toplama yok.", "eyebrow": "Almanya'dan Android uygulamaları", "h1": "Günlük hayat için sade uygulamalar.", "lead": "En az üç dilde, küçük ve anlaşılır Android uygulamaları – her biri bir sorunu iyi çözmek için.", "ca_p": "Finans, enerji, göz sağlığı, mesai", "cg_p": "Okey, kâğıt oyunları ve bir kahvehane", "v1h": "Verilerin sende kalır", "v1p": "Mümkün olan her yerde uygulamalar hesapsız çalışır ve sadece cihazında saklar.", "v2h": "En az üç dil", "v2p": "Her uygulama en az Türkçe, Almanca ve İngilizce – bazıları daha fazla dilde.", "v3h": "Bir uygulama, bir iş", "v3p": "Sade tasarım, hemen anlaşılır – gereksiz ekstralar yok.", "mf_s": "Bütçe, kredi ve taksitler tek yerde.", "ev_s": "Elektrik, gaz, yakıt, pelet ve su: tüketim ve maliyet."},
+en:{"nav_privacy": "Privacy", "nav_contact": "Contact", "live": "Now on Google Play", "st_live": "Available", "cat_apps": "Apps", "cat_games": "Games", "_title": "Exovia – Simple apps for everyday life", "_desc": "Simple Android apps and games, made in Germany. No account, no data collection.", "eyebrow": "Android apps from Germany", "h1": "Simple apps for everyday life.", "lead": "Small, clear Android apps in at least three languages – each made to solve one problem well.", "ca_p": "Finance, energy, eyes, working time", "cg_p": "Okey, card games and a tea house", "v1h": "Your data stays with you", "v1p": "Wherever possible, the apps work without an account and store data only on your device.", "v2h": "At least three languages", "v2p": "Every app comes in at least English, German and Turkish – some in even more languages.", "v3h": "One app, one job", "v3p": "Clear, quick to understand – no needless extras.", "mf_s": "Budgets, loans and installments in one place.", "ev_s": "Electricity, gas, oil, pellets and water: usage and cost."}
 };
 </script>
 <script src="assets/site.js"></script>
