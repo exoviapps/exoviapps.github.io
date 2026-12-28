@@ -6,6 +6,7 @@ Sade, sunucusuz bir site. Çerez ve takip yok, tüm fontlar ve görseller siteni
 index.html            ana sayfa: iki kutu (Uygulamalar / Oyunlar) + yayındaki uygulamalar
 apps/index.html       uygulama listesi (üstte yayında, altta yakında)
 zeitkonto/index.html  Mein Zeitkonto tanıtım sayfası (yakında)
+iptv-player/index.html Exovia IPTV Player sayfası (yakında; sadece canlı altyazı anlatılır, içerik/kanal reklamı yok)
 games/index.html      oyun listesi
 okey/index.html       Exovia Okey tanıtım sayfası (okey/join.html = masa daveti, dokunma)
 cayevi/index.html     Çay Evi tanıtım sayfası (2. dükkânın ne olduğunu asla yazma)

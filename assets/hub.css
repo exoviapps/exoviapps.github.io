@@ -39,3 +39,7 @@ a.item:focus-visible{outline-offset:-3px;border-radius:var(--r)}
 .gcard p{margin:4px 8px 0}
 .pl{margin-top:32px;font-size:15px}
 @media (max-width:760px){.values,.gcards{grid-template-columns:1fr}.hub-hero{padding:36px 0 28px}.cat{padding:18px}.cat .ic{margin-bottom:16px}.lead{font-size:17px}}
+.scene{position:relative;width:100%}
+.scene svg{display:block;width:100%;aspect-ratio:16/9;border-radius:13px}
+.scene .cap{position:absolute;left:8px;right:8px;bottom:5%;text-align:center;padding:0 12px}
+.scene .cap span{display:inline-block;background:rgba(0,0,0,.72);color:#fff;font:600 clamp(15px,4.4vw,20px)/1.35 var(--body);border-radius:6px;padding:5px 12px}
