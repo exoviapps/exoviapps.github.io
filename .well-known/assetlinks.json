@@ -5,7 +5,10 @@
       "namespace": "android_app",
       "package_name": "com.exovia.okey",
       "sha256_cert_fingerprints": [
-        "FB:BD:1A:79:6C:AA:0D:4B:5C:F9:1F:7A:71:DB:16:5F:53:59:66:52:39:96:04:EC:14:09:5F:49:98:52:D6:D3"
+        "FB:BD:1A:79:6C:AA:0D:4B:5C:F9:1F:7A:71:DB:16:5F:53:59:66:52:39:96:04:EC:14:09:5F:49:98:52:D6:D3",
+        "3A:D3:90:B5:1E:B6:84:C6:B2:7D:63:61:D5:9B:5B:7C:A4:10:29:43:23:FC:0B:D2:57:45:FA:11:01:1F:C9:F9",
+        "E6:07:51:A9:4E:B6:DD:5B:70:97:15:E3:57:14:91:60:B1:78:7A:BF:B4:6E:96:8C:D6:54:C6:E6:84:C8:CD:D3",
+        "2A:8F:A6:6F:27:19:4F:CA:D2:EE:A0:9C:8E:E7:94:C3:BF:53:6B:E1:BB:B7:AE:A6:5A:53:40:FE:34:7C:8A:A7"
       ]
     }
   }
