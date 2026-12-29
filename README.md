@@ -42,3 +42,6 @@ assets/               stil, dil kodu, fontlar, görseller
 3. `datenschutz.html` dosyasına yeni uygulama için bir bölüm ekle (`id="yeniapp"`).
 
 Dil: Sayfa tarayıcının diline göre açılır (TR / DE / diğerleri EN). Metinler her sayfanın altındaki `window.I18N` içinde.
+
+## Ziyaretçi sayacı
+GoatCounter (çerezsiz). Her sayfanın sonunda `assets/count.js` satırı var; `okey/join.html` bilerek hariç (masa kodları sayılmasın). Play Store düğmelerinde `data-goatcounter-click` var. Yeni sayfaya aynı satırı ekle.
