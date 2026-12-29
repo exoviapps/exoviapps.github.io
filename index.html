@@ -86,7 +86,7 @@
 
 <footer>
   <div class="wrap">
-    <span>© <span id="year">2026</span> Exovia</span>
+    <span>© <span id="year">2026</span> Exovia<span id="e" style="opacity:.6;font-size:.85em"></span></span>
     <nav>
       <a href="datenschutz.html" data-i18n="nav_privacy">Datenschutz</a>
       <a href="impressum.html">Impressum</a>
@@ -103,6 +103,11 @@ en:{"ev_name": "My Energy Use", "nav_privacy": "Privacy", "nav_contact": "Contac
 };
 </script>
 <script src="assets/site.js"></script>
+<script>
+fetch('https://exovia.goatcounter.com/counter/TOTAL.json').then(r=>r.ok?r.json():null).then(d=>{
+  const n=d&&String(d.count).replace(/\D/g,'');if(n)document.getElementById('e').textContent=' · E'+n;
+}).catch(()=>{});
+</script>
 <script data-goatcounter="https://exovia.goatcounter.com/count" async src="assets/count.js"></script>
 </body>
 </html>
