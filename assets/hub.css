@@ -43,3 +43,13 @@ a.item:focus-visible{outline-offset:-3px;border-radius:var(--r)}
 .scene svg{display:block;width:100%;aspect-ratio:16/9;border-radius:13px}
 .scene .cap{position:absolute;left:8px;right:8px;bottom:5%;text-align:center;padding:0 12px}
 .scene .cap span{display:inline-block;background:rgba(0,0,0,.72);color:#fff;font:600 clamp(15px,4.4vw,20px)/1.35 var(--body);border-radius:6px;padding:5px 12px}
+/* Social channels: plain links only, nothing is loaded from these services */
+.so-p{color:var(--ink2);margin:-6px 0 16px}
+.socs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.soc{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;color:var(--ink);text-decoration:none}
+.soc:hover{background:var(--surface2);border-color:var(--accent)}
+.soc span{min-width:0}
+.soc b{display:block;font:600 17px/1.3 var(--display)}
+.soc small{color:var(--muted);font-size:14px;overflow-wrap:anywhere}
+@media (max-width:900px){.socs{grid-template-columns:1fr 1fr}}
+@media (max-width:340px){.socs{grid-template-columns:1fr}}

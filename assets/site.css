@@ -104,6 +104,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
 footer a{color:var(--ink2);text-decoration:none}
 footer a:hover{color:var(--accent)}
+footer .fsoc{flex-basis:100%;padding-top:14px;border-top:1px solid var(--line)}
 
 /* legal pages */
 .legal{max-width:760px;padding:48px 20px 72px;margin:0 auto}
